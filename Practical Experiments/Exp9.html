@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Product Grid</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 15px 15px 70px;
+    }
+    h1, h2, h3 { text-align: center; }
+    .box {
+      background: #f5f5f5;
+      border: 2px solid black;
+      padding: 15px;
+      margin: 0 auto 30px;
+    }
+    .grid { display: grid; gap: 15px; }
+    .card {
+      background: white;
+      text-align: center;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    .card img { max-width: 100%; }
+    .card p { font-size: 13px; }
+
+    .desktop { max-width: 1000px; }
+    .desktop .grid { grid-template-columns: repeat(4, 1fr); }
+
+    .tablet { max-width: 600px; }
+    .tablet .grid { grid-template-columns: repeat(2, 1fr); }
+
+    .mobile { max-width: 320px; }
+    .mobile .grid { grid-template-columns: 1fr; }
+  </style>
+</head>
+<body>
+  <h1>Responsive Product Grid</h1>
+
+  <h2>Desktop</h2>
+  <div class="box desktop">
+    <div class="grid" id="products">
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/49/a8/6d/49a86d2d569fff2d9d12a8b636a0344c.jpg" alt="Product 1">
+        <h3>Product 1</h3>
+        <p>High-quality item with great features.</p>
+        <p><b>₹499</b></p>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/bd/bc/00/bdbc00c25757be84ccfe7c475cea2e15.jpg" alt="Product 2">
+        <h3>Product 2</h3>
+        <p>Durable and stylish for daily use.</p>
+        <p><b>₹799</b></p>
+      </div>
+      <div class="card">
+        <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/4/7/47837691353878009_1.jpg?rnd=20200526195200&tr=w-1080" alt="Product 3">
+        <h3>Product 3</h3>
+        <p>Lightweight and comfortable.</p>
+        <p><b>₹1,299</b></p>
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/87/ba/1a/87ba1ae596f080b5298202b677052af5.jpg" alt="Product 4">
+        <h3>Product 4</h3>
+        <p>Trendy design with premium quality.</p>
+        <p><b>₹999</b></p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Tablet</h2>
+  <div class="box tablet">
+    <div class="grid copy"></div>
+  </div>
+
+  <h2>Mobile Phone</h2>
+  <div class="box mobile">
+    <div class="grid copy"></div>
+  </div>
+
+  <footer style="position: fixed; left: 20px; bottom: 10px;">
+    <b>Ayush Tyagi<br>2026B01010336</b>
+  </footer>
+
+  <script>
+    const products = document.getElementById("products").innerHTML;
+    document.querySelectorAll(".copy").forEach(grid => grid.innerHTML = products);
+  </script>
+</body>
+</html>

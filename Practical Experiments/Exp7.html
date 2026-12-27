@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website Navigation</title>
+  <style>
+    header {
+      background: lightgray;
+      text-align: center;
+      padding: 12px;
+    }
+    header span { color: red; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    nav a {
+      padding: 6px 4px;
+      text-decoration: none;
+      color: #551a8b;
+    }
+    .blue { gap: 10px; }
+    .blue a { background: lightblue; }
+    .green { gap: 7px; }
+    .green a { background: lightgreen; }
+  </style>
+</head>
+<body>
+  <header>My <span>Website</span> Navigation</header>
+
+  <nav class="blue">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <nav class="green">
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Messages</a>
+    <a href="#">Logout</a>
+  </nav>
+
+  <footer style="position: fixed; left: 10px; bottom: 10px;">
+    <b>Ayush Tyagi<br>2026B01010336</b>
+  </footer>
+</body>
+</html>
