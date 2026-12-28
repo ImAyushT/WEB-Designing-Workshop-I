@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Class Timetable</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Inter", Verdana, sans-serif;
+    background: #fff;
+    color: #1b3552;
+    padding: 20px;
+  }
+  .page {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #f2f6fa;
+    padding: 15px 20px;
+  }
+  .card {
+    background: #fff;
+    border: 4px solid #234a78;
+    border-radius: 20px;
+    padding: 2px 2px 30px;
+  }
+  header {
+    background: #0b2c54;
+    color: #fff;
+    border-radius: 15px;
+    padding: 20px 25px;
+  }
+  h1 { font-size: 30px; }
+  .dept { color: #3d5068; font-size: 15px; padding: 15px 30px 25px; }
+  .table-wrap { overflow-x: auto; padding: 0 34px; }
+  table {
+    width: 100%;
+    min-width: 720px;
+    max-width: 880px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 13px;
+  }
+  th, td { text-align: left; padding: 0 11px; height: 45px; }
+  th {
+    background: #1768b5;
+    color: #fff;
+    font-size: 14px;
+    border: 2px solid #fff;
+  }
+  td { border: 2px solid #90abc6; }
+  tbody tr:nth-child(odd)  { background: #eaf3fc; }
+  tbody tr:nth-child(even) { background: #f8fbff; }
+  td:first-child { font-weight: bold; }
+  .col-day { width: 16%; }
+  footer { padding: 25px 35px 0; font-size: 15px; line-height: 1.8; }
+</style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header>
+        <h1>College Class Timetable</h1>
+      </header>
+      <p class="dept">Department of Computer Science and Engineering</p>
+
+      <div class="table-wrap">
+        <table>
+          <colgroup>
+            <col class="col-day">
+            <col><col><col><col>
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>8:50 – 9:40</th>
+              <th>9:40 – 10:30</th>
+              <th>10:40 – 11:30</th>
+              <th>11:30 – 12:20</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Monday</td><td>Basics of Electrical Engineering</td><td>Fundamentals of Linear Algebra and Statistics</td><td>Fundamentals of Linear Algebra and Statistics</td><td>Essentials Of AI</td></tr>
+            <tr><td>Tuesday</td><td>Programming in C++</td><td>Fundamentals of Linear Algebra and Statistics</td><td>Basics of Electrical Engineering</td><td>Applied Physics</td></tr>
+            <tr><td>Wednesday</td><td>Applied Physics</td><td>Programming in C++</td><td>CAD Lab</td><td>CAD Lab</td></tr>
+            <tr><td>Thursday</td><td>Essentials of AI</td><td>Applied Physics</td><td>Environment & Sustainability</td><td>Web Designing Worshop I</td></tr>
+            <tr><td>Friday</td><td>Environment & Sustainability</td><td>Fundamentals of Linear Algebra and Statistics</td><td>Basics of Electrical Engineering</td><td>Programming in C++</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <footer>
+        <p><strong>Name:</strong> Ayush Tyagi</p>
+        <p><strong>Admission Number:</strong> 2026B01010336</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
